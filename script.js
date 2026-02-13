@@ -26,6 +26,10 @@ function createMovieCard(movie) {
 
 const formElement = document.querySelector("form");
 const listElement = document.querySelector("#movieList");
+const footerTextElement = document.querySelector("#footerText");
+
+let year = new Date().getFullYear();
+footerTextElement.textContent = `Copyright © ${year} Movie App`;
 
 formElement.addEventListener("submit", (event) => {
 
